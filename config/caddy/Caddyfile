@@ -7,5 +7,11 @@
 }
 
 *.internal.{$INTERNAL_APEX_DOMAIN} {
+
+	@nogon host nogon.internal.{$INTERNAL_APEX_DOMAIN}
+	handle @nogon {
+		reverse_proxy docker:4433
+	}
+
 	respond "Hello from the proxy VM"
 }

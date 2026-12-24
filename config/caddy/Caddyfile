@@ -13,5 +13,10 @@
 		reverse_proxy docker:4433
 	}
 
+	@scratch host scratch.internal.{$INTERNAL_APEX_DOMAIN}
+	handle @scratch {
+		reverse_proxy scratch:49374
+	}
+
 	respond "Hello from the proxy VM"
 }

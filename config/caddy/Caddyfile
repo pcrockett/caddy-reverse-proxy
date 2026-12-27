@@ -15,7 +15,7 @@
 
 	@scratch host scratch.internal.{$INTERNAL_APEX_DOMAIN}
 	handle @scratch {
-		reverse_proxy scratch:49374
+		reverse_proxy scratch:4096
 	}
 
 	respond "Hello from the proxy VM"

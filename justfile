@@ -25,7 +25,7 @@ update-blarg:
 update-template:
     copier update --skip-answered
 
-# Build customer version of Caddy with Porkbun extension
+# Build custom version of Caddy with Porkbun extension
 build-caddy:
     mkdir -p artifact
     # porkbun extension v0.3.1

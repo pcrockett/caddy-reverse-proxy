@@ -32,3 +32,7 @@ build-caddy:
     xcaddy build \
         --with github.com/caddy-dns/porkbun@ce0d8d12ed133b8438c28863f6bf3c63bf83a279 \
         --output artifact/caddy
+
+# Browse Caddy logs on the server
+logs:
+    ssh -t $SSH_DEST sudo journalctl -xeu caddy.service

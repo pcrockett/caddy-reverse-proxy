@@ -18,5 +18,10 @@
 		reverse_proxy scratch:4096
 	}
 
+	@halloumi host halloumi.internal.{$INTERNAL_APEX_DOMAIN}
+	handle @halloumi {
+		reverse_proxy halloumi:4096
+	}
+
 	respond "Hello from the proxy VM"
 }

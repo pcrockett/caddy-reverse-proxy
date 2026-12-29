@@ -10,17 +10,17 @@
 
 	@nogon host nogon.internal.{$INTERNAL_APEX_DOMAIN}
 	handle @nogon {
-		reverse_proxy docker:4433
+		reverse_proxy docker.{$TAILNET_DOMAIN}:4433
 	}
 
 	@scratch host scratch.internal.{$INTERNAL_APEX_DOMAIN}
 	handle @scratch {
-		reverse_proxy scratch:4096
+		reverse_proxy scratch.{$TAILNET_DOMAIN}:4096
 	}
 
 	@halloumi host halloumi.internal.{$INTERNAL_APEX_DOMAIN}
 	handle @halloumi {
-		reverse_proxy halloumi:4096
+		reverse_proxy halloumi.{$TAILNET_DOMAIN}:4096
 	}
 
 	respond "Hello from the proxy VM"

@@ -5,6 +5,7 @@ export ENVRC_LOADED=1
 
 export SSH_DEST=user@tailscale-hostname
 export INTERNAL_APEX_DOMAIN=TODO
+export TAILNET_DOMAIN=TODO.ts.net
 
 # putting secrets in envrc because we don't want bitwarden access inside the proxy VM.
 # the VM host is more trusted, will handle the bitwarden access.

@@ -1,6 +1,6 @@
 #!/usr/bin/env blarg
 
-depends_on caddyfile-placed user-created env-configured installed
+depends_on caddyfile-placed user-created env-configured installed core/resolv-stub
 
 UNIT="caddy.service"
 
